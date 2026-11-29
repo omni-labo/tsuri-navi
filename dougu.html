@@ -5,48 +5,89 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>初心者の釣り道具一式｜最初にそろえる基本セットと予算の目安｜釣り入門ナビ</title>
 <meta name="description" content="釣り初心者が最初にそろえる道具一式を解説。竿・リール・糸・仕掛けなどの基本セットから、クーラーボックスや小物類まで、全体像と予算の目安を紹介します。">
-<script src="https://cdn.tailwindcss.com"></script>
-<style>body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@400;700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-<body class="bg-[#EDF5F7] text-stone-800 antialiased">
+<body>
+<div class="progress" id="progress"></div>
 
-<header class="bg-white border-b border-cyan-100 sticky top-0 z-40">
-<div class="max-w-4xl mx-auto px-4 py-3 flex items-center justify-between">
-<a href="index.html" class="font-bold text-lg text-stone-800">釣り入門<span class="text-cyan-700">ナビ</span></a>
-<nav class="text-sm space-x-4">
-<a href="index.html#articles" class="text-stone-600 hover:text-cyan-700">記事一覧</a>
-<a href="privacy.html" class="text-stone-600 hover:text-cyan-700">運営者情報</a>
+<header class="site-head">
+<div class="site-head-in">
+<a href="index.html" class="logo">釣り入門<span class="accent">ナビ</span><small>TSURI NYUMON NAVI</small></a>
+<nav class="site-nav">
+<a href="index.html#articles">記事一覧</a>
+<a href="index.html#categories">カテゴリ</a>
+<a href="privacy.html">運営者情報</a>
 </nav>
 </div>
 </header>
 
-<main class="max-w-3xl mx-auto px-4 py-10">
-<p class="text-xs font-bold text-cyan-700 bg-cyan-50 inline-block px-2 py-1 rounded">道具の準備</p>
-<h1 class="text-2xl sm:text-3xl font-bold mt-3 leading-snug">初心者の釣り道具一式｜最初にそろえるものと予算の目安</h1>
-<p class="text-sm text-stone-500 mt-3">※この記事にはアフィリエイト広告（PR）が含まれます。</p>
+<main class="wrap-narrow">
+<nav class="crumbs">
+<a href="index.html">トップ</a><span class="sep">›</span><span>道具の準備</span><span class="sep">›</span><span>道具一式と予算の目安</span>
+</nav>
 
-<div class="bg-white rounded-2xl border border-cyan-100 p-6 mt-6 space-y-5 leading-relaxed text-[15px]">
-<h2 class="font-bold text-lg border-l-4 border-cyan-700 pl-3">釣りの基本セット（これがないと始まらない）</h2>
-<ul class="list-disc pl-6 space-y-1">
-<li><strong>竿（ロッド）</strong>：釣り方に合った長さと硬さのものを1本。初心者は扱いやすい長さのものから</li>
-<li><strong>リール</strong>：糸を巻いて出し入れする道具。初心者はスピニングリールが基本</li>
-<li><strong>糸（ライン）</strong>：ナイロン製が扱いやすく、初心者向き。太さは釣る魚に合わせる</li>
-<li><strong>仕掛け</strong>：針・オモリ・ウキ・サルカンなどの小物の組み合わせ。釣り方ごとに形が違う</li>
-<li><strong>エサ</strong>：生きエサ（アオイソメ、オキアミ等）や、仕掛け自体に疑似餌が付いたサビキなど</li>
+<span class="kicker">道具の準備</span>
+<h1 class="article-title">初心者の釣り道具一式<br>最初にそろえるものと予算の目安</h1>
+<p class="lede">「何からそろえればいいのか分からない」という最初の疑問に答える記事です。釣りを成り立たせる基本の5点、魚と道具を持ち運ぶもの、安全に欠かせない小物まで、全体像と予算の目安を整理しました。</p>
+<div class="byline">
+<span class="who">釣りラボ編集部</span>
+<span>公開：2026年11月26日</span>
+<span>読了目安：約5分</span>
+</div>
+<p class="pr-note">※この記事にはアフィリエイト広告（PR）が含まれます。</p>
+
+<figure class="photo">
+<img src="https://images.pexels.com/photos/4822240/pexels-photo-4822240.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="木の台の上に並べた竿・リール・ルアーなどの釣り道具">
+<figcaption>Photo: cottonbro studio / Pexels</figcaption>
+</figure>
+
+<nav class="toc">
+<p class="toc-title">目次</p>
+<ol>
+<li><a href="#basic">釣りの基本セット（これがないと始まらない）</a></li>
+<li><a href="#carry">釣った魚と道具を持ち運ぶもの</a></li>
+<li><a href="#small">あると便利・安全に欠かせない小物</a></li>
+<li><a href="#budget">予算の目安</a></li>
+</ol>
+</nav>
+
+<div class="prose">
+
+<section id="basic">
+<h2><span class="no">01</span>釣りの基本セット（これがないと始まらない）</h2>
+<p>まずは、釣りそのものを成り立たせる5点です。釣行前にチェックできるよう、リスト形式にしました。</p>
+<ul class="check">
+<li><input type="checkbox"><span class="tx"><strong>竿（ロッド）</strong>：釣り方に合った長さと硬さのものを1本。初心者は扱いやすい長さのものから</span></li>
+<li><input type="checkbox"><span class="tx"><strong>リール</strong>：糸を巻いて出し入れする道具。初心者はスピニングリールが基本</span></li>
+<li><input type="checkbox"><span class="tx"><strong>糸（ライン）</strong>：ナイロン製が扱いやすく、初心者向き。太さは釣る魚に合わせる</span></li>
+<li><input type="checkbox"><span class="tx"><strong>仕掛け</strong>：針・オモリ・ウキ・サルカンなどの小物の組み合わせ。釣り方ごとに形が違う</span></li>
+<li><input type="checkbox"><span class="tx"><strong>エサ</strong>：生きエサ（アオイソメ、オキアミ等）や、仕掛け自体に疑似餌が付いたサビキなど</span></li>
 </ul>
 <p>竿とリールは、糸まで付いた「セット品」が市販されており、最初の一式としては手軽です。ただし仕掛けは釣り方に合わせて別途用意するのが基本です。</p>
+</section>
 
-<h2 class="font-bold text-lg border-l-4 border-cyan-700 pl-3">釣った魚と道具を持ち運ぶもの</h2>
-<ul class="list-disc pl-6 space-y-1">
+<section id="carry">
+<h2><span class="no">02</span>釣った魚と道具を持ち運ぶもの</h2>
+<ul>
 <li><strong>クーラーボックス</strong>：釣った魚を鮮度よく持ち帰るために必須級。保冷剤も一緒に</li>
 <li><strong>バケツ</strong>：海水をくんだり、魚を一時的に入れたりと出番が多い</li>
 <li><strong>タモ網（玉網）</strong>：大きめの魚を取り込むときに。堤防の高さに合った柄の長さを</li>
 <li><strong>タックルバッグ・ボックス</strong>：仕掛けや小物を整理して持ち運ぶ</li>
 </ul>
+</section>
 
-<h2 class="font-bold text-lg border-l-4 border-cyan-700 pl-3">あると便利・安全に欠かせない小物</h2>
-<ul class="list-disc pl-6 space-y-1">
-<li><strong>ライフジャケット</strong>：水辺では必須の安全装備。詳しくは<a href="anzen.html" class="text-cyan-700 underline">安全の記事</a>へ</li>
+<figure class="photo mid">
+<img src="https://images.pexels.com/photos/6478116/pexels-photo-6478116.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="カラフルなルアーとワブラー">
+<figcaption>Photo: Kaboompics / Pexels</figcaption>
+</figure>
+
+<section id="small">
+<h2><span class="no">03</span>あると便利・安全に欠かせない小物</h2>
+<ul>
+<li><strong>ライフジャケット</strong>：水辺では必須の安全装備。詳しくは<a href="anzen.html">安全の記事</a>へ</li>
 <li><strong>ハサミ・プライヤー（ペンチ）</strong>：糸を切る、針を外すために使う</li>
 <li><strong>針外し</strong>：魚の口から安全に針を外す道具</li>
 <li><strong>帽子・偏光サングラス</strong>：日差し対策と、水面のギラつきを抑えて水中を見やすくする</li>
@@ -54,46 +95,82 @@
 <li><strong>ゴミ袋</strong>：自分のゴミと切れた仕掛けは必ず持ち帰る</li>
 <li><strong>滑りにくい靴</strong>：濡れた堤防や岩場は想像以上に滑る</li>
 </ul>
+</section>
 
-<h2 class="font-bold text-lg border-l-4 border-cyan-700 pl-3">予算の目安</h2>
+<div class="memo">
+<p class="memo-label">編集部のメモ</p>
+<p>道具一式の記事を編集するときに編集部が大切にしているのは、「全部そろえないと始められない」という誤解を解くことです。基本の5点と持ち運びの道具があれば釣りは成立します。小物は釣行のたびに「前回これがあれば」と思ったものから足していく。その順番でそろえると、無駄な買い物が減ります。</p>
+<p class="sign">─ 釣りラボ編集部</p>
+</div>
+
+<section id="budget">
+<h2><span class="no">04</span>予算の目安</h2>
 <p>竿・リールのセットは<strong>おおよそ5千〜1万5千円程度</strong>から市販されています。仕掛けやエサなどの消耗品が数千円、クーラーボックスや小物類を合わせると、最初の一式は<strong>合計1万〜3万円程度</strong>が目安です。</p>
 <p>最初から高価な道具をそろえる必要はありません。まずは基本セットで始めて、釣り方の幅が広がってきたら買い足していくのがおすすめです。釣具店によってはレンタル竿を用意している釣り場や海釣り公園もあるので、買う前に一度体験してみるのもよい方法です。</p>
+<div class="ad-box">
+<h3>商品を探す</h3>
+<p>価格と在庫は各ストアで確認できます。（アフィリエイトリンクは準備中です）</p>
+<span class="soon">楽天市場で探す（準備中）</span>
+<span class="soon">Amazonで探す（準備中）</span>
+</div>
+<p class="note">※価格の目安は一般的な市販価格をもとにした編集部の参考値です。実際の価格は販売店でご確認ください。</p>
+</section>
 
-<div class="bg-cyan-50 rounded-xl p-5">
-<h3 class="font-bold">商品を探す</h3>
-<p class="text-sm text-stone-600 mt-1">価格と在庫は各ストアで確認できます。（アフィリエイトリンクは準備中です）</p>
-<div class="flex flex-wrap gap-3 mt-3">
-<span class="bg-white border border-stone-300 text-stone-500 px-4 py-2 rounded-lg text-sm font-bold">楽天市場で探す（準備中）</span>
-<span class="bg-white border border-stone-300 text-stone-500 px-4 py-2 rounded-lg text-sm font-bold">Amazonで探す（準備中）</span>
+</div>
+
+<div class="author-box">
+<div class="author-mark">釣</div>
+<div>
+<h3>釣りラボ編集部</h3>
+<p>釣り初心者の「最初の一歩」をテーマに、道具の選び方、仕掛けの基礎、釣り場のルールと安全対策を編集しています。道具の目安はメーカーの公表仕様や一般的な釣り場の案内をもとに記載し、地域のルールについては現地の公式確認を呼びかけています。</p>
 </div>
 </div>
 
-<p class="text-sm text-stone-500">※価格の目安は一般的な市販価格をもとにした編集部の参考値です。実際の価格は販売店でご確認ください。</p>
-</div>
-  <div class="bg-white rounded-2xl border border-stone-200 p-6 mt-6">
-    <h2 class="font-bold text-lg border-l-4 border-cyan-700 pl-3">関連記事</h2>
-    <ul class="mt-4 space-y-2 leading-relaxed">
-      <li><a href="sao.html" class="text-stone-600 font-bold underline">竿とリールの選び方｜長さ・硬さ・番手の考え方とセット品の注意点</a></li>
-      <li><a href="basho.html" class="text-stone-600 font-bold underline">釣り場の種類とマナー｜堤防・管理釣り場・船釣りのルールを知ろう</a></li>
-      <li><a href="shikake.html" class="text-stone-600 font-bold underline">仕掛けの基礎｜サビキ・ウキ釣り・ちょい投げの違いと向いている魚</a></li>
-      <li><a href="anzen.html" class="text-stone-600 font-bold underline">安全とライフジャケット｜水辺で命を守るための基本と天候判断</a></li>
-    </ul>
-  </div>
+<nav class="prevnext">
+<span class="empty">これが最初の記事です</span>
+<a href="sao.html" class="next"><span class="dir">次の記事 →</span><span class="ttl">竿とリールの選び方｜長さ・硬さ・番手の考え方とセット品の注意点</span></a>
+</nav>
 
-
-<div class="mt-8 text-center">
-<a href="index.html#articles" class="text-cyan-700 font-bold underline">記事一覧に戻る</a>
+<div class="related">
+<div class="related-head"><h2>関連記事</h2></div>
+<ul>
+<li><a href="sao.html">竿とリールの選び方｜長さ・硬さ・番手の考え方とセット品の注意点<span class="arr">→</span></a></li>
+<li><a href="basho.html">釣り場の種類とマナー｜堤防・管理釣り場・船釣りのルールを知ろう<span class="arr">→</span></a></li>
+<li><a href="shikake.html">仕掛けの基礎｜サビキ・ウキ釣り・ちょい投げの違いと向いている魚<span class="arr">→</span></a></li>
+<li><a href="anzen.html">安全とライフジャケット｜水辺で命を守るための基本と天候判断<span class="arr">→</span></a></li>
+</ul>
 </div>
 </main>
 
-<footer class="bg-white border-t border-cyan-100">
-<div class="max-w-4xl mx-auto px-4 py-6 text-center text-xs text-stone-500 space-y-2">
-<p>本サイトはアフィリエイト広告（Amazonアソシエイト、楽天アフィリエイト等）を利用しています。</p>
-<p>Amazonのアソシエイトとして、当メディアは適格販売により収入を得ています。</p>
-<p><a href="privacy.html" class="underline">プライバシーポリシー・運営者情報</a></p>
-<p>© 釣りラボ編集部</p>
+<footer class="site-foot">
+<div class="foot-in">
+<p class="foot-logo">釣り入門<span class="accent">ナビ</span></p>
+<nav class="foot-nav">
+<a href="index.html">トップ</a>
+<a href="index.html#articles">記事一覧</a>
+<a href="privacy.html">プライバシーポリシー・運営者情報</a>
+</nav>
+<p class="foot-note">本サイトはアフィリエイト広告（Amazonアソシエイト、楽天アフィリエイト等）を利用しています。<br>Amazonのアソシエイトとして、当メディアは適格販売により収入を得ています。</p>
+<p class="foot-note" style="margin-top:.6rem;">© 釣りラボ編集部</p>
 </div>
 </footer>
 
+<script>
+(function(){
+  var bar=document.getElementById('progress');
+  function onScroll(){
+    var h=document.documentElement;
+    var max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  document.querySelectorAll('ul.check li').forEach(function(li){
+    var box=li.querySelector('input[type="checkbox"]');
+    if(!box)return;
+    box.addEventListener('change',function(){li.classList.toggle('done',box.checked);});
+    li.addEventListener('click',function(e){if(e.target!==box){box.checked=!box.checked;li.classList.toggle('done',box.checked);}});
+  });
+})();
+</script>
 </body>
 </html>
